@@ -1,1 +1,1 @@
-web: gunicorn app:app
+web: gunicorn command-center.app:app
